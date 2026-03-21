@@ -1,4 +1,4 @@
-# 🐱🐶 Face Pose Classification using VGG19
+# Face Pose Classification using VGG19
 
 ## 📌 Project Overview
 This project uses VGG19 (pretrained model) with fine-tuning to classify images of different face poses .
