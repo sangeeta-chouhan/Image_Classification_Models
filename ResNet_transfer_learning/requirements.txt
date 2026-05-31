@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+os
+matplotlib
+Pillow
+jupyter
+open-CV
+Python
